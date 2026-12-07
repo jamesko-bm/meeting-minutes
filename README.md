@@ -31,7 +31,7 @@
 ### 1. Supabase
 
 1. https://supabase.com 에서 프로젝트를 만듭니다 (Region: Northeast Asia (Seoul) 권장).
-2. 왼쪽 **SQL Editor** → `supabase/migrations/001_init.sql` 내용을 통째로 붙여 넣고 **Run**.
+2. 왼쪽 **SQL Editor** → `supabase/migrations/` 의 SQL 파일을 번호 순서대로 붙여 넣고 **Run**.
 3. **Edge Functions** 에 `supabase/functions/admin` 을 `admin` 이름으로 배포합니다 (JWT 검증 끄기 — 함수가 직접 확인함).
 4. **Authentication → Sign In / Providers** 에서 **Allow new users to sign up** 을 끕니다.
    (계정은 관리자 화면에서만 만들도록 하기 위함입니다.)
