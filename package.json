@@ -1,0 +1,13 @@
+{
+  "name": "meeting-minutes-cloud",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "회의록 자동화 - 기기 안 AI 받아쓰기·정리, Supabase 저장, Vercel 배포",
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@supabase/supabase-js": "2.120.0",
+    "docx": "9.16.2",
+    "nodemailer": "7.0.13"
+  }
+}
